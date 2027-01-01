@@ -41,3 +41,9 @@ Como la aplicación aún no cuenta con una firma digital comercial, la primera v
 ## Requisitos
 * Computadora con **Windows 10 u 11** (64 bits).
 * Conexión a internet (solo necesaria para descargar la aplicación y recibir actualizaciones).
+## Dónde se guardan tus datos (Importante)
+
+* **Tus datos no están en la nube:** toda la información que registres (publicadores, grupos, informes, etc.) se guarda **únicamente en tu computadora**.
+* **No se sincroniza entre equipos:** si instalas el programa en otra computadora, empezará con los datos en blanco.
+* **Respaldos y responsabilidad:** cada usuario es responsable de cuidar y respaldar la información de su equipo. Si necesitas cambiar de computadora o formatear Windows, asegúrate de guardar antes una copia de seguridad de tus datos.
+* **Actualizaciones seguras:** cuando el programa se actualiza automáticamente a una nueva versión, **tus datos locales no se borran ni se modifican**.
