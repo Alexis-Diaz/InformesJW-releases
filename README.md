@@ -13,7 +13,7 @@ Aplicación de escritorio para Windows diseñada para facilitar la gestión de r
 Sigue estos pasos para instalar **InformesJW** en tu computadora por primera vez:
 
 1. Haz clic en este enlace para ir a la versión más reciente: [**Descargar última versión**](../../releases/latest).
-2. En la parte de abajo de esa página, busca la sección llamada **Assets**.
+2. En la parte de abajo de esa página, busca la lista de **archivos para descargar** (en GitHub aparece con el nombre **Assets**).
 3. Haz clic **únicamente** en el archivo llamado **`InformesJW-win-Setup.exe`** para descargarlo.
    *(Ignora los demás archivos que terminan en `.nupkg` o `.json`; el programa los usa solo para actualizarse.)*
 4. Cuando termine la descarga, abre **`InformesJW-win-Setup.exe`** (lo encontrarás en tu carpeta de **Descargas**).
